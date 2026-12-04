@@ -1,0 +1,8 @@
+{
+  "id": "vault-actions",
+  "name": "Vault Actions",
+  "version": "0.0.1",
+  "minAppVersion": "1.13.0",
+  "author": "imachane",
+  "isDesktopOnly": false
+}
