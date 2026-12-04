@@ -1,0 +1,2 @@
+# obsidian-vault-action
+GitHub Actions風味の構文で定義したワークフローでObsidian Vault操作の自動化をする拡張機能
