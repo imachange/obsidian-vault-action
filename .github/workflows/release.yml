@@ -3,6 +3,12 @@ name: Release
 on:
   push:
     branches: [main]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "成果物検証・アップロードを行うタグ（例: v1.2.0）。空欄の場合は release-please の出力を使用"
+        required: false
+        type: string
 
 # 連続pushで release-please が競合しないよう直列化
 concurrency:
